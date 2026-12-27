@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">PulseVoice</string>
+    <string name="status_online_fast">ONLINE • ULTRA-FAST</string>
+    <string name="status_online_balanced">ONLINE • BALANCED</string>
+    <string name="status_offline_local">OFFLINE • LOCAL ENGINE</string>
+    <string name="state_idle">Tap orb or type to speak</string>
+    <string name="state_listening">Listening live…</string>
+    <string name="state_thinking">Routing voice prompt…</string>
+    <string name="state_streaming">Streaming reply</string>
+    <string name="state_speaking">Speaking reply • Tap orb to interrupt</string>
+    <string name="state_offline_ready">Offline instant reply</string>
+    <string name="cd_voice_orb">Voice assistant orb</string>
+    <string name="cd_history">Conversation history</string>
+    <string name="cd_settings">Voice and latency settings</string>
+    <string name="cd_toggle_keyboard">Toggle text input</string>
+    <string name="cd_toggle_voice_output">Toggle spoken voice replies</string>
+    <string name="cd_send_prompt">Send prompt</string>
+    <string name="cd_replay_reply">Speak reply again</string>
+    <string name="cd_retry_online">Ask Gemini online</string>
+    <string name="cd_clear_history">Clear conversation history</string>
+    <string name="mic_permission_rationale">Microphone access lets PulseVoice listen and respond in real time. You can also type prompts below anytime.</string>
+    <string name="mic_permission_grant">Enable Mic</string>
+    <string name="hint_type_prompt">Ask anything or run an offline command…</string>
+    <string name="history_title">Voice Memory</string>
+    <string name="history_empty">No saved voice turns yet. Tap the orb to start an ultra-low-latency conversation.</string>
+    <string name="settings_title">Latency &amp; Voice Engine</string>
+</resources>
